@@ -10,8 +10,8 @@
   --radius-lg: 20px;
   --radius-pill: 999px;
 
-  --container-max: 1160px;
-  --reader-max: 840px;
+  --container-max: 100%;
+  --reader-max: 100%;
 
   /* Default theme: Off-white restful paper */
   --bg-canvas: #f7f3ea;
